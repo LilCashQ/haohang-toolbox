@@ -1,0 +1,45 @@
+<resources>
+    <!-- 浩航配色：与工具箱 Compose 设计系统 Hx 完全一致（清新：淡绿白 / 白 / 淡绿 / 墨绿） -->
+    <color name="primary">#7EDCA2</color>
+    <color name="on_primary">#0C3A22</color>
+
+    <color name="secondary">#5E7A69</color>
+    <color name="on_secondary">#FFFFFF</color>
+
+    <color name="primary_container">#DFF3E6</color>
+    <color name="on_primary_container">#0C3A22</color>
+
+    <color name="tertiary">#F5C04A</color>
+    <color name="on_tertiary">#3A2800</color>
+    <color name="external_mod_ad">#FF8A3D</color>
+
+    <color name="error">#E8605A</color>
+    <color name="on_error">#FFFFFF</color>
+
+    <color name="background">#F3F8F4</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#EFF7F1</color>
+    <color name="on_background">#1D2B22</color>
+    <color name="on_surface">#1D2B22</color>
+    <color name="on_surface_variant">#4E6155</color>
+
+    <color name="outline">#B0CCB8</color>
+    <color name="white">#FFFFFF</color>
+    <color name="divider">#D5E5D9</color>
+
+    <color name="scrim">#661D2B22</color>
+
+    <color name="glow_green">#7EDCA2</color>
+    <color name="glow_cyan">#4DB6E8</color>
+
+    <color name="primary_tint10">#1A7EDCA2</color>
+    <color name="primary_tint20">#337EDCA2</color>
+
+    <color name="abi_label_text">#0C3A22</color>
+    <color name="accent_text">#2E9E63</color>
+
+    <color name="text_primary">#1D2B22</color>
+    <color name="text_secondary">#4E6155</color>
+    <color name="qa_icon_color">#1D2B22</color>
+    <color name="ic_launcher_adaptive_back">#F3F8F4</color>
+</resources>

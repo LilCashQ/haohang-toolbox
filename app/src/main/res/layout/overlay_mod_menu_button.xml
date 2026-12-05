@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="48dp"
+    android:layout_height="48dp"
+    android:background="@drawable/bg_hx_fab"
+    android:paddingLeft="6dp"
+    android:paddingTop="6dp"
+    android:paddingRight="9dp"
+    android:paddingBottom="9dp">
+
+    <ImageButton
+        android:id="@+id/mod_menu_fab"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@android:color/transparent"
+        android:src="@mipmap/ic_launcher"
+        android:padding="0dp"
+        android:scaleType="fitCenter" />
+
+</FrameLayout>

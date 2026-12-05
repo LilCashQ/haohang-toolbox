@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 工具箱列表行的图标框：32dp 浅绿底 + 1dp 描边，和 HxRow 一致。 -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="#EFF7F1" />
+    <stroke android:width="1dp" android:color="#D5E5D9" />
+</shape>

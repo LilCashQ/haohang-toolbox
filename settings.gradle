@@ -1,0 +1,37 @@
+pluginManagement {
+    repositories {
+        google {
+            content {
+                includeGroupByRegex("com\\.android.*")
+                includeGroupByRegex("com\\.google.*")
+                includeGroupByRegex("androidx.*")
+            }
+        }
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+        maven { url 'https://jitpack.io' }
+        maven { url "https://repo.opencollab.dev/maven-snapshots" }
+        maven { url "https://repo.opencollab.dev/maven-releases" }
+    }
+}
+
+rootProject.name = "haohang"
+
+// 启动器（应用外壳，applicationId 保持 org.levimc.launcher 以继承现有数据）
+include ':app'
+include ':minecraft'
+include ':pojav_controls'
+
+// 工具箱（Compose 界面与工具）
+include ':toolbox'
+include ':engine'
+include ':core:seedgen'
+include ':feature:home'
+include ':feature:map'
